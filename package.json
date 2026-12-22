@@ -32,5 +32,6 @@
     "@vitejs/plugin-vue": "^4.2.3",
     "sass": "^1.64.1",
     "vite": "^4.4.9"
-  }
+  },
+  "license": "LicenseRef-MITNC-1.0"
 }

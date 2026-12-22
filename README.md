@@ -75,3 +75,8 @@
 - **用户体验佳**：精心设计的界面和交互
 - **扩展性强**：可根据需求进行定制和扩展
 - **数据安全**：完善的数据备份和恢复机制
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 协议（SPDX: `LicenseRef-MITNC-1.0`）。
+除 Anthropic, PBC 及其关联方与 Claude 相关系统外，允许自由使用、修改与分发。
